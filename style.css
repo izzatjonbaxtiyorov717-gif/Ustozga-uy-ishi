@@ -1,0 +1,41 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    background-color: #2A5D5A;
+
+}
+h1 {
+    text-align: center;
+    color: white;
+    background-color: #311313;
+    font-size: 75px;
+    margin-top: 22px;
+
+}
+.theme {
+    margin: auto;
+    width: 636px;
+    height: 116px;
+}
+.father {
+    margin: 61px 220px;
+    background-color: black;
+    border: 10px solid red;
+    width: 1000px;
+    height: 638px;
+}
+.children {
+    height: 259px;
+    background-color: #1FE8B7;
+    font-size: 24px;
+    padding: 54px 40px;
+}
+.children1 {
+    margin: 29px 42px;
+}
+.children2 {
+    margin: 0 42px;
+}
